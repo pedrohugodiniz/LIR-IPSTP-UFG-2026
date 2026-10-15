@@ -1,8 +1,5 @@
 # LIR-IPSTP-UFG-2026
-Este repositório armazena os códigos usados durante as análises metabolômicas no projeto de mestrado de Pedro Hugo Diniz Gonçalves, sob a orientação da profa. Dra. Simone Gonçalves da Fonseca e do Prof. Dr. Luís Gustavo Araújo Gardinassi. Os código são de propriedade privada dos autores, professores e membros do Laboratório de Imunorregulação. 
-
-### Projeto-de-Mestrado-em-Imunologia
-Este repositório é privado e contém os scripts, fluxos de processamento e análises estatísticas referentes ao projeto de mestrado vinculado ao Programa de Pós-Graduação em Medicina Tropical e Saúde Pública. O foco da pesquisa é a investigação de assinaturas metabólicas em pacientes vivendo com HIV e sua correlação com perfis imunológicos específicos.
+Este repositório armazena os códigos usados durante as análises metabolômicas no projeto de mestrado de Pedro Hugo Diniz Gonçalves, sob a orientação da profa. Dra. Simone Gonçalves da Fonseca e do Prof. Dr. Luís Gustavo Araújo Gardinassi. Os código são de propriedade privada dos autores, professores e membros do Laboratório de Imunorregulação. Este repositório é privado e contém os scripts, fluxos de processamento e análises estatísticas referentes ao projeto de mestrado vinculado ao Programa de Pós-Graduação em Medicina Tropical e Saúde Pública (PPGMTSP) do Instituto de Patologia Tropical e Saúde Pública (IPTSP) da Universiade Federal de Goiás (UFG). O foco da pesquisa é a investigação de assinaturas metabólicas em pacientes vivendo com HIV e sua correlação com perfis imunológicos específicos.
 
 ### **Escopo do Projeto**
 O estudo utiliza ferramentas de Bioinformática para analisar dados metabolômicos, buscando identificar as vias metabólicas alteradas e correlações imunológicas.
