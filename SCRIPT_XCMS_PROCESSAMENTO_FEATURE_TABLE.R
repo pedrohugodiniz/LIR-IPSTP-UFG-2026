@@ -14,7 +14,7 @@ library(ggplot2)
 # IMPORTANDO OS ARQUIVOS
 #-------------------------------------------------------------------------------
 files <- list.files(
-  "D:\\Users\\pedro\\Documents\\Documentos\\8 - Pesquisa\\Mestrado\\Mestrado Em Imunologia\\4 - Pesquisa\\treino Analise de Metaboloma\\malaria_LCMS",
+  "CAMINHO\\malaria_LCMS",
   pattern = "\\.mzML$",
   full.names = TRUE
 )
@@ -62,7 +62,7 @@ xdata <- adjustRtime(
   xdata,
   param = ObiwarpParam()
 )
-# duvida: porque a amostra 8 foi usada como center sample
+# duvida: porque a amostra 8 foi usada como center sample. verificar se é um controle.
 
 #-------------------------------------------------------------------------------
 # AGRUPAR FEATURES
